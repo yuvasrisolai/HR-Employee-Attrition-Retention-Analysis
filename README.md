@@ -12,8 +12,7 @@ The objective is to identify key factors that influence attrition and help HR te
 
 🎯 Project Objectives
 
-Analyze employee demographics, job roles, income, tenure, and performance.<img width="1366" height="768" alt="Screenshot (115)" src="https://github.com/user-attachments/assets/a89d2848-5a07-44a7-a02a-12e8f053128a" />
-
+Analyze employee demographics, job roles, income, tenure, and performance.
 
 Identify high-risk groups with higher attrition.
 
